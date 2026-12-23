@@ -13,6 +13,11 @@ export default defineConfig({
   server: {
     host: "0.0.0.0",
     allowedHosts: true,
+    // Tauri's Rust build writes into src-tauri/target; watching it crashes
+    // Vite's FSWatcher on Windows with EBUSY while cargo holds the files.
+    watch: {
+      ignored: ["**/src-tauri/**"],
+    },
   },
   preview: {
     host: "0.0.0.0",

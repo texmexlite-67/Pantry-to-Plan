@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "check": "tsc --noEmit",
@@ -23,6 +26,7 @@
     "@axe-core/playwright": "^4.13.0",
     "@playwright/test": "^1.66.1",
     "@tailwindcss/vite": "4.1.17",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/node": "22.19.17",
     "@types/react": "19.2.7",
     "@types/react-dom": "19.2.3",
